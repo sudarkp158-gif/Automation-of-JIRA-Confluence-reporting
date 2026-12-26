@@ -60,7 +60,7 @@ ScriptRunner HAPI
 
 JQL
 
-c
+#### Business Benefits
 
 Reduced manual status-reporting effort
 
